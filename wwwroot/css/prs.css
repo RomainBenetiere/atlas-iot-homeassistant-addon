@@ -1,0 +1,20 @@
+﻿/*********************start  PRS*******************************/
+
+
+
+
+.prsUnitsButton {
+    max-height: 7vw;
+    text-align: center;
+}
+
+.prsReading {
+    text-align: center;
+    font-size: 15vw;
+}
+
+.prsUnits {
+    margin-top: 9vw;
+}
+
+/*********************end  PRS*******************************/

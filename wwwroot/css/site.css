@@ -1,0 +1,257 @@
+@import url('open-iconic/font/css/open-iconic-bootstrap.min.css');
+
+@font-face {
+	font-family: Avenir;
+	src: url('Avenir-black.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: AvenirLight;
+	src: url('Avenir-light.ttf') format('truetype');
+}
+
+
+* {
+	font-family: Avenir;
+	font-weight: 900;
+}
+
+.verticalCenter {
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.HorizontalCenter {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+.box {
+	margin-bottom:10px;
+    height: 153px;
+ }
+
+
+.caglogo {
+	margin-left:10px;
+	margin-top:10px;
+	display: inline-block;
+	font-family:AvenirLight;
+	font-weight:800;
+}
+
+.logoImg {
+	height:40px;
+	width:40px;
+}
+
+
+
+.sensor-name {
+	float: left;
+	margin-right: 10px;
+	margin-top: 10px;
+	font-size: large;
+	text-align: right;
+	font-family: AvenirLight;
+	font-weight: 800;
+}
+
+
+.sensor-type {
+	float: right;
+	margin-right: 10px;
+	margin-top: 10px;
+	font-size: large;
+	text-align: right;
+	font-family: AvenirLight;
+	font-weight: 800;
+}
+
+
+.reading {
+	text-align: center;
+	font-size: 300%;
+	font-style: normal;
+	
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-ms-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+}
+
+.noSensor {
+	font-Size:350%;
+	color: white;
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-ms-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+}
+
+
+
+
+.SensorTypeFont {
+	font-family: AvenirLight;
+	Out font-weight: 800;
+}
+
+.AtlasLogo
+{
+	padding-top:10px;
+}
+
+
+.AtlasLogoFrontPage {
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+
+.detail
+{
+	text-align: center;
+    font-weight: bold;
+	font-size: 500%;
+}
+
+.navbutton
+{
+	width:55px;
+	height:55px;
+}
+
+
+.PageHead {
+	font-size: xx-large;
+	text-align: left;
+	font-family: AvenirLight;
+	font-weight: 800;
+}
+
+
+a.nopadding{
+	padding:0;
+	margin:0;
+}
+
+
+
+/*  BUTTONS */
+.button-group
+{
+	position: absolute;
+	bottom: 75px;
+}
+
+.BottomButton {
+	position: absolute;
+	width: 55px;
+	height: 55px;
+}
+
+.BottomButton1 {
+    left: 0px;
+}
+.BottomButton3 {
+    left: 220px;
+}
+.BottomButton2 {
+    left: 110px;
+}
+
+.FloatButtonHeight {
+	height:55px;
+}
+
+
+.button {
+	background-color: #333333;
+	border: none;
+	color: white;
+	text-align: center;
+	font-size: 19px;
+	font-weight: Bold;
+	border-radius: 8px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.VersionInfo {
+	font-family: AvenirLight;
+	font-weight: 800;
+	margin-top: 15px;
+	color:white;
+}
+
+.settingMenu {
+	text-align: center;
+	display: block;
+}
+
+
+#brightness_slider.e-control.e-slider .e-handle {
+	height: 30px;
+	width: 10px;
+	top: 3px;
+	border-radius: 15px;
+	background-color: white;
+}
+
+.EzoSetupGroup {
+	padding-top:5px;
+}
+
+.GridHeaderCAG {
+	font-size: 17px;
+	font-weight: 800;
+}
+
+
+.AlarmColor {
+	background-color: red;
+}
+
+.databaseDownloadButton {
+	margin-top: 30px;
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	color: white;
+	background-color: #333333;
+}
+.calButton {
+	font-size: 16px;
+
+}
+
+.calButtonInput {
+	border-radius: 5px;
+	border-width:1px;
+	margin:8px;
+}
+
+.MQTTText{
+	font-size:11px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

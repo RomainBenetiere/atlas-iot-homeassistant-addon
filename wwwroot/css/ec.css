@@ -1,0 +1,105 @@
+﻿/*******************EC ****************************************/
+
+
+.ecReading {
+    margin-top: 70px;
+    text-align: center;
+    font-size: 15vw;
+}
+
+.ecUnits {
+    margin-top: 19vw;
+}
+
+.ecUnit {
+    font-size: xx-large;
+    vertical-align: bottom;
+    text-align: center;
+}
+
+.ecUnitsButton {
+    max-height: 7vw;
+    text-align: center;
+}
+
+.ecAtcGroup {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+}
+
+.ecAtcLabel {
+    font-size: xx-large;
+    text-align: right;
+}
+
+.ecAtcReading {
+    font-size: xx-large;
+    text-align: right;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.ecAtc {
+    text-align: right;
+}
+
+.ecSetupHeader {
+    font-size: x-large;
+}
+
+.ecSetupCurrentReading {
+    font-size: 10vw;
+}
+
+.ecKButtons {
+    padding-bottom: 15px;
+}
+
+.ecButtonOne {
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.ecButtonClear {
+    margin-top: 10px;
+}
+
+.ecCalculated {
+    color: #006838;
+    margin-top: 10px;
+}
+
+.ecWhite {
+    font-size: x-large;
+}
+
+.ecLittleNote {
+    font-size: small;
+    font-style: italic;
+}
+
+.ecBlack {
+    font-size: medium;
+}
+
+.ecRightDiv {
+    padding-top: 25px;
+}
+
+.ecDryCal {
+    color: #c8df8d;
+}
+
+.ecCalRow {
+    padding-top: 25px;
+}
+.ecCalRowMil {
+    padding-top: 20px;
+}
+
+.ecCalNumber {
+    max-height: 75px;
+}
+
+/*******************END EC************************************/

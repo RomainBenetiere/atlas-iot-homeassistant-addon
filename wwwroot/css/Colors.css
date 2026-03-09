@@ -1,0 +1,397 @@
+﻿.DarkButtonBGColor {
+    background-color: #333333;
+}
+
+.buttonColors {
+    background-color: #333333;
+    color: white;
+}
+
+
+.ColorDark {
+    color: black;
+}
+
+.ColorLight {
+    color: white;
+}
+
+
+
+.co2BGColor {
+    background-color: #f58220;
+}
+
+.doBGColor {
+    background-color: #fdb814;
+}
+
+.doReadingColor {
+    color: black;
+}
+
+.doDetailColor {
+    color: white;
+}
+
+.doInstructionsColor {
+    color: white;
+}
+
+.doCommentsColor {
+    color: #ec2227;
+}
+
+.doButtonColors {
+    background-color: black;
+    color: white;
+}
+
+.doCal0Colors {
+    background-color: black;
+    color: #fdb814;
+}
+
+.doSetupCurrentReadingColor {
+    color: black;
+}
+
+
+
+.ecBGColor {
+    background-color: #0db14b;
+}
+
+.fclColors {
+    color: black;
+    background-color: White;
+}
+
+floColors {
+    color: black;
+    background-color: #7ac4d3;
+}
+
+.floTotalVolumeCaptionColor {
+    color: #467680;
+}
+
+.floTotalVolumeReadingColors {
+    color: white;
+    background-color: #467680;
+}
+
+floUnitsButtonColors {
+    color: black;
+    background-color: #467680;
+}
+
+.floratePerColor {
+    color: white;
+}
+
+.florateColors {
+    color: #467680;
+    background-color: white;
+}
+
+.flowRateDropdownColor {
+    color: white;
+}
+
+.floSetupHeaderColor {
+    color: white;
+}
+
+.floMeterSetupTextColor {
+    color: white;
+}
+
+.floCustomMeterButtonColors {
+    color: white;
+    background-color: #467680;
+}
+
+.floCustomSaveButtonColors {
+    color: black;
+    background-color: #ffd200;
+}
+
+.floCustomHeaderColor {
+    color: #7ac4d3;
+}
+
+.floCompatabilityGuideColors {
+    color: #ffd200;
+    background-color: #333333;
+}
+
+.floCustomSubHeaderColor {
+    color: white;
+}
+
+.floCustomSmallLabelColor {
+    color: #ffd200;
+}
+
+.humidityBGColor {
+    background-color: #00a86b;
+}
+
+.MilYellowText {
+    color: #ffd200;
+}
+
+.MilYellowBGColor {
+    background-color: #ffd200;
+}
+
+.MilBlueTextColor {
+    color: #7ac4d3;
+}
+
+.Mil7DayBoxBGColor {
+    background-color: #333333;
+}
+
+.Mil30DayBoxBGColor {
+    background-color: #58595b;
+}
+
+.MilMunicipalGridErrorColor {
+    color: #BE1E2D;
+}
+
+.milWaterHeaderColor {
+    color: white;
+}
+
+.milWaterTempColor {
+    color: white;
+}
+
+.milWaterECColor {
+    color: yellow;
+}
+
+.milAlarmsHeaderColor {
+    color: black;
+}
+
+.milAlarmColors {
+    color: green;
+    background-color: black;
+}
+
+.milAlarmHeaderColor {
+    color: white;
+}
+
+.milBlackwaterReadingColor {
+    color: #939598;
+}
+
+.o2BGColor {
+    background-color: #c12026;
+}
+
+.o2ButtonBGColor {
+    background-color: black;
+}
+
+.o2SubInstructions2Color {
+    color: white;
+}
+
+.orpBGColor {
+    background-color: #05aed8;
+}
+
+.orpInstructionsColor {
+    color: white;
+}
+
+.orpSubInstructionsColor {
+    color: black;
+}
+
+.orpSubInstructions2Color {
+    color: white;
+}
+
+.orpButtonColors {
+    background-color: black;
+    color: white;
+}
+
+.orpSetupCurrentReadingColor {
+    color: black;
+}
+
+.buttonOrpCalClearColor {
+    color: white;
+}
+
+.phBGColor {
+    background-color: #f05333;
+}
+
+
+.button4BGColor {
+    background-color: #d6262d;
+}
+
+.button7BGColor {
+    background-color: #fdd108;
+}
+
+.button10BGColor {
+    background-color: #05add8;
+}
+
+.pmpYellowColor {
+    color: #fcb714;
+}
+
+.pmpBlueColor {
+    color: #00549b;
+}
+
+.pmpBlueBGColor {
+    background-color: #00549b;
+}
+
+.pmpGreyBGColor {
+    background-color: #58595b;
+}
+
+.pmpBGColor {
+    background-color: #1793cf;
+}
+
+.pmpVolumeAmountEntryBGColor {
+    background-color: white;
+}
+
+.pmpDoseAmountEntryBGColor {
+    background-color: white;
+}
+
+.pmpDoseAmountEntryUnitsBGColor {
+    background-color: white;
+}
+
+.pmpFlowAmountEntryBGColor {
+    background-color: white;
+}
+
+.pmpCalibrateButtonColors {
+    background-color: black;
+    color: white;
+}
+
+.pmpCalibrateButtonGreyColor {
+    color: white;
+}
+
+.pmpSetupCurrentReadingColor {
+    color: black;
+}
+
+.prsColors {
+    color: white;
+    background-color: #58595b;
+}
+
+.prsReadingColor {
+    color: black;
+}
+
+.rgbColor {
+    color: black;
+}
+
+.RGBRedLabelColor {
+    color: #f05133;
+}
+
+.RGBGreenLabelColor {
+    color: #39b54a;
+}
+
+.RGBBlueLabelColor {
+    color: #00aeef;
+}
+
+.RGBTextColor {
+    color: white;
+}
+.rtdBGColor {
+    background-color: #bdbfc1;
+}
+
+.RTDSetupSubheadColor {
+    color: black;
+}
+
+.RTDSetupCurrentReadingColor {
+    color: black;
+}
+
+.RTDCalButtonBGColor {
+    color: white;
+}
+
+
+.RTDSetupSubheadBGColor {
+    background-color: grey;
+}
+
+.RTDCalButtonBGColor {
+    background-color: black;
+}
+
+.SaveButtonColors {
+    background-color: yellow;
+    color: black;
+}
+
+.FloBorderRight {
+    border-right-color: #7ac4d3;
+}
+
+.MilMunicipalBGColor {
+    background-color: #1993c3;
+}
+
+.MilSurfaceBGColor {
+    background-color: #7ac4d3;
+}
+
+.MilGrayBGColor {
+    background-color: #58595b;
+}
+
+.MilBlackBGColor {
+    background-color: #231f20;
+}
+
+.turbBGColor {
+    background-color: #4f4f4f;
+}
+
+
+.MQTTCheckbox {
+    background-color: white;
+    color: black;
+}
+
+.calButtonBorderLight{
+    border-color:white;
+}
+
+.calButtonBorderDark {
+    border-color: Black;
+}
+
+

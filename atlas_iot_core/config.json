@@ -1,0 +1,53 @@
+{
+  "name": "Atlas IoT Core",
+  "version": "0.1.0",
+  "slug": "atlas_iot_core",
+  "description": "Expose Atlas IoT Core UI and MQTT integration as a Home Assistant add-on.",
+  "url": "https://example.com/atlas-iot-docs",
+  "ingress": false,
+  "startup": "services",
+  "init": false,
+  "boot": "auto",
+  "arch": [
+    "armhf",
+    "armv7"
+  ],
+  "ports": {
+    "8080/tcp": 8080
+  },
+  "ports_description": {
+    "8080/tcp": "Web UI for Atlas IoT Core"
+  },
+  "panel_icon": "mdi:water-percent",
+  "host_network": false,
+  "hassio_role": "default",
+  "hassio_api": false,
+  "homeassistant_api": false,
+  "auth_api": false,
+  "stdin": false,
+  "gpio": true,
+  "uart": true,
+  "devices": [
+    "/dev/ttyUSB0:/dev/ttyUSB0:rwm",
+    "/dev/ttyACM0:/dev/ttyACM0:rwm"
+  ],
+  "schema": {
+    "mqtt_host": "str?",
+    "mqtt_port": "int(1, 65535)?",
+    "mqtt_username": "str?",
+    "mqtt_password": "str?",
+    "use_tls": "bool?",
+    "remote_computer": "str?",
+    "benchtop": "str?"
+  },
+  "options": {
+    "mqtt_host": "core-mosquitto",
+    "mqtt_port": 1883,
+    "mqtt_username": "",
+    "mqtt_password": "",
+    "use_tls": false,
+    "remote_computer": "",
+    "benchtop": ""
+  }
+}
+

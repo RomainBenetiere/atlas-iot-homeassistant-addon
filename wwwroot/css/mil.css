@@ -1,0 +1,79 @@
+﻿/*********************Start Mil*******************************/
+.milWaterHeader {
+    font-size: x-large;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.milWaterTemp {
+    font-size: large;
+    text-align: center;
+}
+
+.milWaterEC {
+    font-size: large;
+    text-align: center;
+    margin-top: 75px;
+}
+
+.milAlarmsHeader {
+    font-size: x-large;
+    color: black;
+    text-align: center;
+}
+
+.milAlarm {
+    font-size: large;
+    text-align: center;
+    width: 100%;
+    margin: 5px;
+    height: 10vh;
+}
+
+.milAlarmHeader {
+    font-size: x-large;
+    font-weight: 900;
+    text-align: center;
+}
+
+.waterButton {
+    margin-left: 0pt;
+    margin-right: 0pt;
+    height: 50pt;
+    line-height: 50pt;
+}
+
+.MilTimeRows {
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+.MilTime {
+    margin-left: auto;
+    font-size: 5vh;
+    font-family: AvenirLight;
+    font-weight: 100;
+}
+.MilSmallInput {
+    height:auto;
+    padding-top:0;
+    padding-bottom:0;
+    line-height:1.1;
+}
+
+
+
+MilBottomButton2 {
+    left: 110px;
+}
+.MilBottomButton3 {
+    left: 220px;
+}
+.MilBottomButton5 {
+    left: 550px;
+}
+
+
+
+
+/*********************end  Mil*******************************/

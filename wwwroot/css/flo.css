@@ -1,0 +1,119 @@
+﻿/*********************Start flo*******************************/
+
+
+.floTotalVolumeCaption {
+    font-size: 4vw;
+}
+
+.floTotalVolumeReading {
+    font-size: 7vw;
+}
+
+.floUnitsButton {
+    font-size: 4vw;
+    margin-top: 5vw;
+}
+
+.floResetButton {
+    font-size: 2vw;
+    margin-top: 5vw;
+}
+
+.floratePer {
+    font-size: 4vw;
+}
+
+.florate {
+    font-size: 4vw;
+    margin-top: 25px;
+    margin-right: 25px;
+}
+
+.flowRateDropdown {
+    font-size: 2vw;
+    border-style: none;
+}
+
+.floMeterType {
+    height: 300px;
+}
+
+
+.floSetupHeader {
+    font-size: 3vw;
+}
+
+.floMeterSetupText {
+    font-size: x-large;
+    text-align: center;
+}
+
+
+
+.floCustomMeterButtonDiv {
+    text-align: center;
+}
+
+.floCustomSaveButton {
+    font-size: xx-large;
+}
+
+
+.floCustomHeader {
+    font-size: 3vw;
+}
+
+.floCompatabilityGuide {
+    border-radius: 15px;
+    font-size: 2.5vw;
+    padding: 5px;
+}
+
+.floCompatabilityGuideDiv {
+    margin-top: 10px;
+}
+
+.floCustomSubHeader {
+    font-size: 2.5vw;
+    text-align: center;
+}
+
+.floCustomLeftVol {
+    padding-left: 0px;
+    padding-right: 3px;
+}
+
+.floCustomLeftPulse {
+    padding-left: 0px;
+    padding-right: 7px;
+}
+
+.floCustomRightVol {
+    padding-left: 7px;
+    padding-right: 0px;
+}
+
+.floCustomRightPulse {
+    padding-left: 3px;
+    padding-right: 0px;
+}
+
+.floCustomInput {
+    width: 100%;
+}
+
+.floCustomTimeButton {
+    margin-top: 15px;
+    font-size: x-large;
+}
+
+.floCustomSmallLabel {
+    font-size: small;
+}
+
+.floCustomSaveButtonDiv {
+    height: 55px;
+    width: 55px;
+    margin-top: 15px;
+}
+/*********************end  flo*******************************/

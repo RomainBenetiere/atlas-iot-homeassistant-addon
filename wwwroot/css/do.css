@@ -1,0 +1,91 @@
+﻿/*******************do ****************************************/
+.do {
+    background-color: #fdb814;
+}
+
+.doIndexReading {
+    text-align: center;
+    font-size: 250%;
+    font-style: normal;
+}
+
+
+.DOUnits {
+    text-align: center;
+    font-size: 100%;
+    font-style: normal;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+.doReading {
+    text-align: center;
+    font-size: 15vw;
+}
+
+.doReadingDiv {
+    margin-top: 8vw;
+}
+
+.doDetail {
+    font-size: 7vw;
+    vertical-align: bottom;
+    text-align: left;
+    margin-top: 7vw;
+}
+
+.doSetupReading {
+    font-size: x-large;
+}
+
+.doInstructions {
+    font-size: medium;
+    text-align: left;
+}
+
+.doSubInstructions {
+    font-size: small;
+    text-align: left;
+}
+
+.doComment {
+    font-size: small;
+    text-align: left;
+}
+
+.doCommentBig {
+    font-size: x-large;
+    text-align: center;
+}
+
+.doClearCalButton {
+    padding-top: 30px;
+    width: 100%;
+}
+
+.doBottle {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    max-height: 150px;
+}
+
+.calDoDiv {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.doSetupCurrentReading {
+    font-size: 10vw;
+}
+
+.buttonDoCalClear {
+    text-align: left;
+}
+
+.doClearCalButton {
+    padding-top: 30px;
+    width: 100%;
+}
+
+/*******************END do ************************************/

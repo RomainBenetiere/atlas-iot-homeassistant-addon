@@ -1,0 +1,247 @@
+﻿/**************start  Indoor Air*******************************/
+
+.IaqCO2BoxBackground {
+    /*	background-color: #177a99;*/
+    background-image: linear-gradient(to bottom right, #f58220, #351b07);
+}
+
+.IaqTempBoxBackground {
+    /*	background-color: #177a99;*/
+    background-image: linear-gradient(to bottom right, #bdbfc1, #383838);
+}
+
+.IaqHumidityBoxBackground {
+    /*	background-color: #177a99;*/
+    background-image: linear-gradient(to bottom right, #00a86b, #003822);
+}
+
+.IaqO2BoxBackground {
+    /*	background-color: #177a99;*/
+    background-image: linear-gradient(to bottom right,#c12026, #380005);
+}
+
+
+
+.IAQbox {
+    width: 100%;
+}
+
+
+.IACo2Box {
+   line-height:1.0;
+   height:100%;
+}
+
+.IACO2Div {
+    margin-bottom: 1%;
+    padding-left: 0px;
+}
+
+.IATEMPDiv {
+    margin-bottom: 1%;
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+.IACo2HeaderRow {
+    height: 10%;
+    margin-left: 1%;
+    margin-right: 1%;
+    font-size: 150%;
+}
+
+
+.IACo2ReadingRow {
+    margin-bottom: auto;
+    margin-top: auto;
+    margin-left: 0px;
+    margin-right: 0px;
+    height:100%;
+}
+
+
+.IAHighLowTime {
+    font-size: large;
+    font-weight:100;
+    margin-bottom:0px;
+}
+
+.IACo2Reading {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+    font-size: 20vh;
+    text-align:center;
+}
+
+.IACo2UnitsRow {
+    width:100%;
+    font-size:X-large; 
+    margin-left:auto;
+    margin-right:auto;
+    height:20%;
+}
+
+.e-chart{
+    margin-right:auto;
+    margin-left:auto;
+}
+
+.IACO2Units {
+    margin-right: 0%;
+    margin-left: auto;
+}
+
+
+.IAO2Div {
+    padding-left: 0px;
+}
+
+.IAO2Box {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.IAo2Header {
+    font-size: x-large;
+}
+
+.IAO2Reading {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+    font-size: 15vh;
+    text-align:center;
+}
+
+.IAo2Footer {
+    font-size: x-large;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+
+.IATimeDiv {
+    margin-bottom: 0px;
+    margin-top: auto;
+}
+
+.IATimeBox {
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+.IATimeRows {
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+.IATime {
+    margin-right: auto;
+    font-size: 5vh;
+    font-family:AvenirLight;
+    font-weight:100;
+}
+
+
+.IACo2Symbol {
+    max-height: 10vw;
+    max-width: 10vw;
+    margin-left: 10px;
+    margin-right: 0px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 0px;
+    margin-bottom: auto;
+}
+
+.IAo2Symbol {
+    max-height: 15vw;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+.IATempBox {
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 15vh;
+    margin-bottom: auto;
+    margin-top: auto;
+    line-height:1;
+    text-align:center;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+.IAhumSymbol {
+    height: 6vw;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+
+.IAtempSymbol {
+    width: 6vw;
+}
+
+.IATemperatureRow {
+    margin-left: 0px;
+    margin-right: 2%;
+    margin-bottom: 2%;
+}
+
+
+.IAHumidityRow {
+    margin-left: 0px;
+    margin-right: 2%;
+}
+
+.IALowReading {
+    margin-left:10px;
+    margin-right:auto;
+    margin-top:auto;
+}
+
+.IAHighReading {
+    margin-left:auto;
+    margin-right:10px;
+    margin-top:auto;
+
+}
+
+
+.IAHigh {
+    margin-right: 5px;
+    margin-left: auto;
+    margin-top: 10px;
+    margin-bottom: auto;
+    font-size: large;
+    text-align: end;
+    line-height: 1.25
+}
+
+.IALow {
+    font-size: large;
+    margin-right: 5px;
+    margin-left: auto;
+    margin-top: auto;
+    margin-bottom: 10px;
+    text-align: end;
+    line-height: 1.25
+}
+
+.IAArrow{
+    font-family:AvenirLight;
+    font-weight:100;
+    
+}
+
+/**************end  Indoor Air*******************************/

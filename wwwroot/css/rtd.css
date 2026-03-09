@@ -1,0 +1,58 @@
+﻿@import url('open-iconic/font/css/open-iconic-bootstrap.min.css');
+
+/****************** RTD ****************************************/
+
+.RTDReading {
+    margin-top: 70px;
+    text-align: center;
+    font-size: 14vw;
+}
+
+.RTDSetupReading {
+    font-size: x-large;
+    text-align: left;
+}
+
+.RTDCalibrateHeader {
+    font-size: 17pt;
+    text-align: center;
+}
+
+.RTDSetupSubhead {
+    font-size: 17pt;
+    text-align: center;
+}
+
+.RTDSetupCurrentReading {
+    text-align: left;
+    font-size: 20vh;
+    line-height: normal;
+}
+
+.RTDCalButton {
+    font-size: large;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 175px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.RTDCalImage {
+    max-height: 35vw;
+    margin-top:15px;
+}
+
+.rtdReadingDiv {
+    margin-top: 8vw;
+}
+
+.rtdUnitsButton {
+    max-height: 10vw;
+    text-align: center;
+}
+
+.rtdUnits {
+    margin-top: 15vw;
+}
+/*******************END RTD ************************************/

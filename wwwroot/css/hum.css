@@ -1,0 +1,33 @@
+﻿/*********************Start Hum*******************************/
+
+
+
+.hum {
+    margin-top: 7vw;
+}
+
+.humSymbol {
+    max-height: 10vw;
+    margin-top: 3vw;
+}
+
+.humReading {
+    font-size: 10vw;
+}
+
+.tempSymbol {
+    max-height: 10vw;
+    margin-top: 3vw;
+    text-align: right;
+}
+
+.humTempReading {
+    font-size: 10vw;
+    text-align: left;
+}
+
+.hi {
+    font-size: xx-large;
+    text-align: center;
+}
+/*********************end   Hum*******************************/

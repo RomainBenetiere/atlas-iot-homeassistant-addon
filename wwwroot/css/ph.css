@@ -1,0 +1,77 @@
+﻿/********************************* ph ****************************/
+
+.pHreading {
+    text-align: center;
+    font-size: 18vw;
+}
+
+.ph-scale {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+/****   SLOPE ********/
+.slope-group {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+}
+
+
+.slope_label {
+    font-size: xx-large;
+    text-align: right;
+}
+
+
+.slope_reading {
+    font-size: xx-large;
+    text-align: right;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.slope {
+    text-align: right;
+}
+
+
+/****** END  SLOPE *******/
+/****************** pH Setup *******************************/
+
+.phSetupCurrentReading {
+    text-align: left;
+    font-size: 20vw;
+    line-height: normal;
+}
+
+.phSetupReading {
+    font-size: x-large;
+}
+
+.instructions {
+    font-size: medium;
+    text-align: center;
+}
+
+.clear-cal-button {
+    padding-top: 10px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.cal-arrow {
+    max-height: 120px;
+}
+
+.phBottle {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    max-height: 120px;
+}
+
+
+/****************** END pH Setup *******************************/

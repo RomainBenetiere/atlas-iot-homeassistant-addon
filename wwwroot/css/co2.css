@@ -1,0 +1,20 @@
+﻿/*******************CO2 ****************************************/
+
+
+.co2detail {
+    font-size: 7vw;
+    vertical-align: bottom;
+    text-align: left;
+    margin-top: 7vw;
+}
+
+.co2Reading {
+    text-align: center;
+    font-size: 15vw;
+}
+
+.co2ReadingDiv {
+    margin-top: 8vw;
+}
+
+/*******************End CO2 ************************************/

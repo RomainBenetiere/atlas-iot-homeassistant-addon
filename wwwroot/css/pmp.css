@@ -1,0 +1,193 @@
+﻿/*********************start  pmp*******************************/
+
+
+.pmpSquare {
+    font-size: 5vh;
+    text-align: center;
+    margin-top: 6vh;
+    padding-left: 6vw;
+    padding-right: 6vw;
+    padding-top: 6vh;
+    padding-bottom: 6vh;
+}
+
+
+.mediaButton {
+    height: 45px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.mediabar {
+    margin-top: 10px;
+}
+
+.toprow {
+    margin-top: 6vh;
+}
+
+.PMPMode {
+    font-size: XX-Large;
+}
+
+.PMPModeDetail {
+    font-size: large;
+}
+
+.PMPContinuousBox {
+    margin-top: 9vw;
+    text-align: center;
+}
+
+.PMPContinuousReading {
+    font-size: 15vh;
+}
+
+.PMPContinuousUnits {
+    font-size: 10vh;
+}
+
+.pmpVolumeAmount {
+    font-size: x-large;
+}
+
+.pmpVolumeTotal {
+    font-size: x-large;
+}
+
+
+
+.pmpVolumeAmountEntry {
+    font-size: 10vh;
+}
+
+.pmpVolumeAmountEntryUnits {
+    font-size: 7vh;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.PMPVolumeReading {
+    font-size: 10vh;
+}
+
+.PMPVolumeUnits {
+    font-size: 7vh;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.PMPDoseReading {
+    font-size: 7vh;
+    margin-top: 7vh;
+    padding-left: 15px;
+}
+
+.PMPDoseUnits {
+    font-size: 5vh;
+}
+
+
+.pmpDoseAmountEntry {
+    font-size: 5vh;
+    width: 75%;
+}
+
+.pmpDoseAmountEntryUnits {
+    font-size: 5vh;
+    padding-bottom: 0;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+
+
+.pmpFlowAmountEntryUnitsLeft {
+    font-size: 5vh;
+    padding-bottom: 0;
+    margin-top: auto;
+    margin-bottom: 0;
+    margin-right: 15px;
+}
+
+.pmpFlowAmountEntryUnitsRight {
+    font-size: 5vh;
+    padding-bottom: 0;
+    margin-top: auto;
+    margin-bottom: 0;
+    margin-left: 15px;
+}
+
+.pmpFlowAmountEntry {
+    font-size: 5vh;
+    width: 15%;
+}
+
+.PMPFlowTotal {
+    font-size: 7vh;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.PMPFlowTotalUnits {
+    font-size: 5vh;
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-left: 10px;
+}
+
+.pmpCalibrateSubhead {
+    font-size: small;
+}
+
+
+.pmpCalibrateButton {
+    font-size: x-large;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.pmpCalibrateButtonGrey {
+    font-size: x-large;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 220px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.pmpSetupCurrentReading {
+    text-align: left;
+    font-size: 10vw;
+    line-height: normal;
+}
+
+.PMPCalibrationNote {
+    font-size: small;
+}
+
+.pmpAmountDispensed {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: x-large;
+    width: 100px;
+}
+
+.pmpContReadingDiv {
+    margin-top: 7vw;
+}
+
+.pmpVolReadingDiv {
+    margin-top: 7vw;
+}
+
+
+
+/*********************end  pmp*******************************/

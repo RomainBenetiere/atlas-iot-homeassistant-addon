@@ -1,0 +1,48 @@
+﻿/*******************Start O2**********************************/
+
+
+
+
+.o2UnitsButton {
+    max-height: 7vw;
+    text-align: center;
+}
+
+.o2Reading {
+    text-align: center;
+    font-size: 15vw;
+}
+
+.o2Units {
+    margin-top: 9vw;
+}
+
+.o2SetupHeader {
+    font-size: x-large;
+}
+
+.o2SetupCurrentReading {
+    font-size: 10vw;
+}
+
+.o2Button {
+    margin-left: 10px;
+}
+
+.calO2Div {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.o2Instructions {
+    font-size: x-large;
+    text-align: left;
+}
+
+.o2SubInstructions {
+    font-size: medium;
+    text-align: left;
+}
+
+
+/*********************End O2**********************************/
