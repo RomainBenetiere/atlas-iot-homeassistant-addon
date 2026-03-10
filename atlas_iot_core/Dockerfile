@@ -9,11 +9,9 @@ RUN apk add --no-cache \
 
 WORKDIR /usr/src/atlas-iot
 
-# Download AtlasIoTCore binary from GitHub Releases (or another URL)
-# You must publish an "AtlasIOTCore" asset at the URL below.
-ARG ATLAS_VERSION=0.1.0
-ARG ATLAS_URL="https://github.com/RomainBenetiere/atlas-iot-homeassistant-addon/releases/download/v${ATLAS_VERSION}/AtlasIOTCore"
-RUN curl -L "${ATLAS_URL}" -o /usr/src/atlas-iot/AtlasIOTCore && \
+# Download AtlasIoTCore binary from Google Drive (direct download URL)
+RUN curl -L "https://drive.google.com/uc?export=download&id=1TPGID_nwHkJgA83B4UAiO9hUcduEPdPO" \
+    -o /usr/src/atlas-iot/AtlasIOTCore && \
     chmod +x /usr/src/atlas-iot/AtlasIOTCore
 
 # Copy remaining runtime files from the add-on folder into the image
